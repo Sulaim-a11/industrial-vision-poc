@@ -38,7 +38,7 @@ Manual visual inspection on high-speed assembly lines creates throughput bottlen
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com<YOUR-GITHUB-USERNAME>/industrial-vision-poc.git
+git clone https://github.com/Sulaim-a11/industrial-vision-poc.git
 cd industrial-vision-poc
 
 # 2. Build and launch both containers
