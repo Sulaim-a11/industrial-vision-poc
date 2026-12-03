@@ -2,8 +2,8 @@
 
 An end-to-end **Pre-Sales & Solutions Engineering Proof-of-Concept (PoC)** demonstrating automated visual quality inspection for manufacturing lines. Built with a decoupled microservice architecture combining **FastAPI**, **YOLOv8**, **Streamlit**, and **Docker** on **AWS EC2**.
 
-> **🔗 Live Demo Portal:** `http://<YOUR-EC2-PUBLIC-IP>:8501` *(Update after Step 3 AWS deployment)*  
-> **🔌 Live REST API Docs (Swagger):** `http://<YOUR-EC2-PUBLIC-IP>:8000/docs`
+> **🔗 Live Demo Portal:** `http://16.178.137.238:8501` *(Update after Step 3 AWS deployment)*  
+> **🔌 Live REST API Docs (Swagger):** `http://16.178.137.238:8000/docs`
 
 ---
 
